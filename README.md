@@ -69,6 +69,10 @@ Each changeset is written to `.changeset/` and formatted with the formatter that
 selects, as `changeset add` does. Packages that `.changeset/config.json` leaves out get no changeset: anything matched
 by `ignore`, and private packages unless `privatePackages.version` is enabled.
 
+Run Renovate from a workflow. It needs a [GitHub App](https://docs.renovatebot.com/modules/platform/github/) to open
+pull requests: save the app's client ID as the `RENOVATE_APP_CLIENT_ID` variable and its private key as the
+`RENOVATE_APP_PRIVATE_KEY` secret.
+
 **.github/workflows/renovate.yaml**
 
 ```yaml
@@ -112,10 +116,16 @@ jobs:
           node-version-file: .node-version
       - name: Install Node.js dependencies
         run: pnpm install
+      - id: app-token
+        name: Mint GitHub App installation token
+        uses: actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510 # v3.3.0
+        with:
+          client-id: ${{ vars.RENOVATE_APP_CLIENT_ID }}
+          private-key: ${{ secrets.RENOVATE_APP_PRIVATE_KEY }}
       - name: Run Renovate
         env:
           LOG_FILE: ${{ runner.temp }}/renovate.log
-          LOG_FILE_LEVEL: info
+          LOG_FILE_LEVEL: warn
           LOG_LEVEL: ${{ inputs.log-level }}
           RENOVATE_ALLOWED_COMMANDS:
             '["^pnpm install --frozen-lockfile --ignore-scripts$", "^pnpm renovate-changesets$"]'
@@ -124,6 +134,7 @@ jobs:
           RENOVATE_DRY_RUN: ${{ inputs.is-dry-run == true && 'full' || '' }}
           RENOVATE_GITHUB_COM_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           RENOVATE_REPOSITORIES: ${{ github.repository }}
+          RENOVATE_TOKEN: ${{ steps.app-token.outputs.token }}
         run: pnpm exec renovate
       - name: Assert Renovate reported no warnings or errors
         if: ${{ !cancelled() }}
