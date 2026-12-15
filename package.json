@@ -3,9 +3,15 @@
   "version": "1.0.9",
   "description": "Changesets for all of your Renovate updates.",
   "keywords": [
+    "cargo",
     "catalog",
+    "changelog",
     "changeset",
     "changesets",
+    "dependencies",
+    "dependency-updates",
+    "docker",
+    "github-actions",
     "monorepo",
     "renovate",
     "workspace"
