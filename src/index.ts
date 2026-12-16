@@ -63,7 +63,7 @@ Updated {{> packageLink}}{{#if displayFrom}} from \`{{displayFrom}}\`{{/if}} to 
 `;
 
 /** A {@link Upgrade} paired with a workspace package. */
-export type PackageUpgrade = Upgrade & { changesetPackageName: string };
+export type PackageUpgrade = Upgrade & { changesetPackageName: string; isLockFileMaintenance: boolean };
 
 type ChangesetConfig = NonNullable<Awaited<ReturnType<typeof readConfig>>["config"]>;
 
@@ -140,7 +140,11 @@ export const mapUpgradesToPackages = ({
       packageNameList = [owningPackageName];
     }
 
-    return [...new Set(packageNameList)].map((changesetPackageName) => ({ ...upgrade, changesetPackageName }));
+    return [...new Set(packageNameList)].map((changesetPackageName) => ({
+      ...upgrade,
+      changesetPackageName,
+      isLockFileMaintenance: upgrade.updateType === "lockFileMaintenance",
+    }));
   });
 
 export const writeChangesets = async ({

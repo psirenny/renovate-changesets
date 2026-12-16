@@ -137,6 +137,7 @@ const buildResolvedUpgrade = (overrides: Partial<PackageUpgrade> = {}): PackageU
   depType: "dependencies",
   displayFrom: "^2.0.2",
   displayTo: "^3.0.0",
+  isLockFileMaintenance: false,
   manager: "npm",
   newDigest: null,
   newName: null,
@@ -303,7 +304,12 @@ describe(writeChangesets, () => {
 
     await expect(
       createChangeset({
-        resolvedUpgrade: { changesetPackageName: "solo", depName: "ky", packageFile: "package.json" },
+        resolvedUpgrade: {
+          changesetPackageName: "solo",
+          depName: "ky",
+          isLockFileMaintenance: false,
+          packageFile: "package.json",
+        },
         template: "{{currentDigest}}",
       }),
     ).rejects.toThrow(/"currentDigest" not defined/u);
@@ -312,6 +318,7 @@ describe(writeChangesets, () => {
         resolvedUpgrade: {
           changesetPackageName: "solo",
           depName: "ky",
+          isLockFileMaintenance: false,
           packageFile: "package.json",
         },
         template: "{{#if currentDigest}}{{currentDigest}}{{else}}none{{/if}}",
@@ -1364,7 +1371,6 @@ const buildUpgrade = ({
     return {
       branchName: "renovate/all",
       displayTo: "",
-      isLockFileMaintenance: true,
       manager: shape.manager,
       packageFile,
       updateType: "lockFileMaintenance",

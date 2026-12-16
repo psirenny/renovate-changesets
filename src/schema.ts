@@ -12,7 +12,6 @@ export const upgradeSchema = z
     displayFrom: z.string().nullish(),
     displayTo: z.string().nullish(),
     isGroup: z.boolean().nullish(),
-    isLockFileMaintenance: z.boolean().nullish(),
     isLockfileUpdate: z.boolean().nullish(),
     isMajor: z.boolean().nullish(),
     isMinor: z.boolean().nullish(),
