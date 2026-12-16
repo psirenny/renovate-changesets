@@ -1,5 +1,162 @@
 # renovate-changesets
 
+## 1.1.1
+
+### Patch Changes
+
+- [#105](https://github.com/psirenny/renovate-changesets/pull/105)
+  [`374cba0`](https://github.com/psirenny/renovate-changesets/commit/374cba010aa5abbeabc4afac962fa715d620c995) Thanks
+  [@psirenny](https://github.com/psirenny)! - Fixed a crash when Renovate runs lockfile maintenance.
+
+- [#94](https://github.com/psirenny/renovate-changesets/pull/94)
+  [`939a795`](https://github.com/psirenny/renovate-changesets/commit/939a79556d75972753e8a88a0c9a0291fd5a0ad8) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated
+  [actions/create-github-app-token](https://github.com/actions/create-github-app-token) from `v3.3.0` to `v3.4.0`.
+
+- [#94](https://github.com/psirenny/renovate-changesets/pull/94)
+  [`939a795`](https://github.com/psirenny/renovate-changesets/commit/939a79556d75972753e8a88a0c9a0291fd5a0ad8) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated
+  [changesets/action](https://github.com/changesets/action) from `v2.1.2` to `v2.2.0`.
+
+- [#94](https://github.com/psirenny/renovate-changesets/pull/94)
+  [`939a795`](https://github.com/psirenny/renovate-changesets/commit/939a79556d75972753e8a88a0c9a0291fd5a0ad8) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [@logtape/testing](https://github.com/dahlia/logtape)
+  from `2.4.2` to `2.4.3`.
+
+- [#94](https://github.com/psirenny/renovate-changesets/pull/94)
+  [`939a795`](https://github.com/psirenny/renovate-changesets/commit/939a79556d75972753e8a88a0c9a0291fd5a0ad8) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated
+  [markdownlint-cli2](https://github.com/DavidAnson/markdownlint-cli2) from `0.24.0` to `0.24.2`.
+
+- [#94](https://github.com/psirenny/renovate-changesets/pull/94)
+  [`939a795`](https://github.com/psirenny/renovate-changesets/commit/939a79556d75972753e8a88a0c9a0291fd5a0ad8) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [yargs](https://github.com/yargs/yargs) from `18.2.0`
+  to `18.2.1`.
+
+- [#94](https://github.com/psirenny/renovate-changesets/pull/94)
+  [`939a795`](https://github.com/psirenny/renovate-changesets/commit/939a79556d75972753e8a88a0c9a0291fd5a0ad8) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [renovate](https://github.com/renovatebot/renovate)
+  from `44.227.4` to `44.264.1`.
+
+- [#94](https://github.com/psirenny/renovate-changesets/pull/94)
+  [`939a795`](https://github.com/psirenny/renovate-changesets/commit/939a79556d75972753e8a88a0c9a0291fd5a0ad8) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [oxlint](https://github.com/oxc-project/oxc) from
+  `1.93.0` to `1.97.0`.
+
+- [#94](https://github.com/psirenny/renovate-changesets/pull/94)
+  [`939a795`](https://github.com/psirenny/renovate-changesets/commit/939a79556d75972753e8a88a0c9a0291fd5a0ad8) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated
+  [@changesets/should-skip-package](https://github.com/changesets/changesets) from `1.0.0` to `1.0.1`.
+
+- [#94](https://github.com/psirenny/renovate-changesets/pull/94)
+  [`939a795`](https://github.com/psirenny/renovate-changesets/commit/939a79556d75972753e8a88a0c9a0291fd5a0ad8) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [oxfmt](https://github.com/oxc-project/oxc) from
+  `0.78.0` to `0.82.0`.
+
+- [#94](https://github.com/psirenny/renovate-changesets/pull/94)
+  [`939a795`](https://github.com/psirenny/renovate-changesets/commit/939a79556d75972753e8a88a0c9a0291fd5a0ad8) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [vitest](https://github.com/vitest-dev/vitest) from
+  `5.1.0` to `5.1.2`.
+
+- [#94](https://github.com/psirenny/renovate-changesets/pull/94)
+  [`939a795`](https://github.com/psirenny/renovate-changesets/commit/939a79556d75972753e8a88a0c9a0291fd5a0ad8) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated
+  [@vitest/coverage-v8](https://github.com/vitest-dev/vitest) from `5.1.0` to `5.1.2`.
+
+- [#76](https://github.com/psirenny/renovate-changesets/pull/76)
+  [`250c5fb`](https://github.com/psirenny/renovate-changesets/commit/250c5fbe3b6d66901ce7729fb833f756c9c2fba7) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [node](https://github.com/nodejs/node) from `24` to
+  `26`.
+
+- [#94](https://github.com/psirenny/renovate-changesets/pull/94)
+  [`939a795`](https://github.com/psirenny/renovate-changesets/commit/939a79556d75972753e8a88a0c9a0291fd5a0ad8) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [@logtape/lint](https://github.com/dahlia/logtape)
+  from `2.4.2` to `2.4.3`.
+
+- [#94](https://github.com/psirenny/renovate-changesets/pull/94)
+  [`939a795`](https://github.com/psirenny/renovate-changesets/commit/939a79556d75972753e8a88a0c9a0291fd5a0ad8) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated
+  [markdownlint](https://github.com/DavidAnson/markdownlint) from `0.42.1` to `0.42.2`.
+
+- [#94](https://github.com/psirenny/renovate-changesets/pull/94)
+  [`939a795`](https://github.com/psirenny/renovate-changesets/commit/939a79556d75972753e8a88a0c9a0291fd5a0ad8) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated
+  [@fast-check/vitest](https://github.com/dubzzz/fast-check) from `0.5.0` to `0.6.2`.
+
+- [#107](https://github.com/psirenny/renovate-changesets/pull/107)
+  [`4e6eb1b`](https://github.com/psirenny/renovate-changesets/commit/4e6eb1b23eaaa88ef61cc5d905ca81c9e0d9126d) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated
+  [pnpm/action-setup](https://github.com/pnpm/action-setup) from `v6.0.10` to `v6.1.1`.
+
+- [#96](https://github.com/psirenny/renovate-changesets/pull/96)
+  [`43c36a1`](https://github.com/psirenny/renovate-changesets/commit/43c36a1753721090f91b33932d5eee72fd166e04) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated
+  [@changesets/changelog-github](https://github.com/changesets/changesets) from `1.0.1` to `2.0.1`.
+
+- [#95](https://github.com/psirenny/renovate-changesets/pull/95)
+  [`2fa87e1`](https://github.com/psirenny/renovate-changesets/commit/2fa87e1dad14523fcaca3875304d3e0fb5859dbc) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [renovate](https://github.com/renovatebot/renovate)
+  from `44.264.1` to `45.32.2`.
+
+- [#94](https://github.com/psirenny/renovate-changesets/pull/94)
+  [`939a795`](https://github.com/psirenny/renovate-changesets/commit/939a79556d75972753e8a88a0c9a0291fd5a0ad8) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [@logtape/logtape](https://github.com/dahlia/logtape)
+  from `2.4.2` to `2.4.3`.
+
+- [#94](https://github.com/psirenny/renovate-changesets/pull/94)
+  [`939a795`](https://github.com/psirenny/renovate-changesets/commit/939a79556d75972753e8a88a0c9a0291fd5a0ad8) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated `oxlint-tsgolint` from `7.0.2006` to `7.0.2009`.
+
+- [#94](https://github.com/psirenny/renovate-changesets/pull/94)
+  [`939a795`](https://github.com/psirenny/renovate-changesets/commit/939a79556d75972753e8a88a0c9a0291fd5a0ad8) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated
+  [actions/setup-node](https://github.com/actions/setup-node) from `v7.1.0` to `v7.2.0`.
+
+- [#107](https://github.com/psirenny/renovate-changesets/pull/107)
+  [`4e6eb1b`](https://github.com/psirenny/renovate-changesets/commit/4e6eb1b23eaaa88ef61cc5d905ca81c9e0d9126d) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated
+  [actions/setup-node](https://github.com/actions/setup-node) from `v7.0.0` to `v7.2.0`.
+
+- [#34](https://github.com/psirenny/renovate-changesets/pull/34)
+  [`60b1818`](https://github.com/psirenny/renovate-changesets/commit/60b18186fd99985be467c3f31e52bf66a9fbc9a9) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [ubuntu](https://github.com/actions/runner-images)
+  from `24.04` to `26.04`.
+
+- [#94](https://github.com/psirenny/renovate-changesets/pull/94)
+  [`939a795`](https://github.com/psirenny/renovate-changesets/commit/939a79556d75972753e8a88a0c9a0291fd5a0ad8) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated
+  [@changesets/config](https://github.com/changesets/changesets) from `4.0.1` to `4.1.0`.
+
+- [#94](https://github.com/psirenny/renovate-changesets/pull/94)
+  [`939a795`](https://github.com/psirenny/renovate-changesets/commit/939a79556d75972753e8a88a0c9a0291fd5a0ad8) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated
+  [@changesets/cli](https://github.com/changesets/changesets) from `3.0.3` to `3.2.0`.
+
+- [#94](https://github.com/psirenny/renovate-changesets/pull/94)
+  [`939a795`](https://github.com/psirenny/renovate-changesets/commit/939a79556d75972753e8a88a0c9a0291fd5a0ad8) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [tsdown](https://github.com/rolldown/tsdown) from
+  `0.23.7` to `0.23.10`.
+
+- [#94](https://github.com/psirenny/renovate-changesets/pull/94)
+  [`939a795`](https://github.com/psirenny/renovate-changesets/commit/939a79556d75972753e8a88a0c9a0291fd5a0ad8) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated
+  [@types/node](https://github.com/DefinitelyTyped/DefinitelyTyped) from `26.6.6` to `26.6.12`.
+
+- [#94](https://github.com/psirenny/renovate-changesets/pull/94)
+  [`939a795`](https://github.com/psirenny/renovate-changesets/commit/939a79556d75972753e8a88a0c9a0291fd5a0ad8) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [pnpm](https://github.com/pnpm/pnpm) from `12.18.0`
+  to `12.29.0`.
+
+- [#94](https://github.com/psirenny/renovate-changesets/pull/94)
+  [`939a795`](https://github.com/psirenny/renovate-changesets/commit/939a79556d75972753e8a88a0c9a0291fd5a0ad8) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated
+  [npm-package-json-lint](https://github.com/tclindner/npm-package-json-lint) from `11.0.1` to `11.6.0`.
+
+- [#94](https://github.com/psirenny/renovate-changesets/pull/94)
+  [`939a795`](https://github.com/psirenny/renovate-changesets/commit/939a79556d75972753e8a88a0c9a0291fd5a0ad8) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [turbo](https://github.com/vercel/turborepo) from
+  `2.11.10` to `2.11.14`.
+
 ## 1.1.0
 
 ### Minor Changes
