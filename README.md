@@ -100,10 +100,13 @@ on:
 concurrency:
   cancel-in-progress: true
   group: renovate
+permissions:
+  contents: read
 jobs:
   renovate:
     name: Renovate
     runs-on: ubuntu-24.04
+    timeout-minutes: 30
     steps:
       - name: Checkout Git repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
