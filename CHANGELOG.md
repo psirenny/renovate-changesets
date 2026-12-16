@@ -1,5 +1,14 @@
 # renovate-changesets
 
+## 1.1.0
+
+### Minor Changes
+
+- [#99](https://github.com/psirenny/renovate-changesets/pull/99)
+  [`a11da3a`](https://github.com/psirenny/renovate-changesets/commit/a11da3a452ea6fec7553243245b54a804d12e122) Thanks
+  [@psirenny](https://github.com/psirenny)! - Added a Renovate preset. Extend `github>psirenny/renovate-changesets` to
+  use it.
+
 ## 1.0.9
 
 ### Patch Changes
