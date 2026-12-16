@@ -10,6 +10,9 @@
     "local>psirenny/renovate-changesets"
   ],
   "gitAuthor": "psirenny-bot[bot] <328334403+psirenny-bot[bot]@users.noreply.github.com>",
+  "github-actions": {
+    "managerFilePatterns": ["/^README\\.md$/"]
+  },
   "gitIgnoredAuthors": ["328334403+psirenny-bot[bot]@users.noreply.github.com"],
   "ignorePresets": ["group:monorepos", "group:recommended"],
   "labels": ["Maintenance"],
