@@ -1,4 +1,5 @@
 .git/
 .vscode/
+default.json
 pnpm-lock.yaml
 renovate.json

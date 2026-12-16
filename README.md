@@ -183,14 +183,13 @@ to skip failing build scripts and catch any potential problems in CI instead.
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   // …
-  "commitMessageExtra": "to `{{#if isPinDigest}}{{{newDigestShort}}}{{else}}{{#if isMajor}}{{prettyNewMajor}}{{else}}{{#if isSingleVersion}}{{prettyNewVersion}}{{else}}{{#if newValue}}{{{newValue}}}{{else}}{{{newDigestShort}}}{{/if}}{{/if}}{{/if}}{{/if}}`",
-  "commitMessageTopic": "`{{{depName}}}`",
+  "extends": ["github>psirenny/renovate-changesets#v1.1.0"],
   "gitIgnoredAuthors": ["12345678+your-bot[bot]@users.noreply.github.com"],
   "platformCommit": "enabled",
 }
 ```
 
-`commitMessageTopic`, `commitMessageExtra` modify pull request titles to match the text generated in Changeset messages.
+The `renovate-changesets` preset makes pull request titles read like your changesets.
 
 `platformCommit` allows Renovate to sign commits by using the Git platform API instead of using Git directly.
 
