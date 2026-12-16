@@ -688,7 +688,9 @@ describe(main, () => {
     });
 
     await expect(main(["--cwd", fileDirectory])).resolves.toBe(1);
+
     mainRecorder.assertLogged({ level: "error", message: /RENOVATE_POST_UPGRADE_COMMAND_DATA_FILE/u });
+
     await expect(readChangesets({ fileDirectory })).resolves.toStrictEqual([]);
   });
 
@@ -705,6 +707,7 @@ describe(main, () => {
     vi.stubEnv("RENOVATE_POST_UPGRADE_COMMAND_DATA_FILE", await writeUpgradesFileContent("{}"));
 
     await expect(main(["--cwd", fileDirectory])).resolves.toBe(1);
+
     mainRecorder.assertLogged({ level: "error", message: /expected array, received object/u });
   });
 
@@ -812,6 +815,7 @@ describe(main, () => {
     expect.hasAssertions();
 
     await expect(main(["--cwdd", "/elsewhere"])).resolves.toBe(1);
+
     mainRecorder.assertLogged({ level: "error", message: /Unknown argument/u });
   });
 
@@ -819,6 +823,7 @@ describe(main, () => {
     expect.hasAssertions();
 
     await expect(main(["one"])).resolves.toBe(1);
+
     mainRecorder.assertLogged({ level: "error", message: /Unknown argument/u });
   });
 });
