@@ -70,7 +70,7 @@
       "cache": false
     },
     "renovateconfig:check": {
-      "inputs": ["renovate.json"]
+      "inputs": ["default.json", "renovate.json"]
     },
     "test": {
       "inputs": ["src/**/*.ts", "vitest.config.ts"]

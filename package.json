@@ -54,7 +54,7 @@
     "oxlint:fix": "oxlint --fix --type-aware --max-warnings 0",
     "prepack": "pnpm run build",
     "publish-packages": "changeset publish",
-    "renovateconfig:check": "renovate-config-validator --strict",
+    "renovateconfig:check": "renovate-config-validator --strict --no-global default.json renovate.json",
     "test": "vitest run",
     "typescript:check": "tsc --noEmit",
     "v8r:check": "v8r \"**/*.json\" \"**/*.yaml\"",
