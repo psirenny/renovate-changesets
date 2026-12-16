@@ -13,6 +13,10 @@
   "gitIgnoredAuthors": ["328334403+psirenny-bot[bot]@users.noreply.github.com"],
   "ignorePresets": ["group:monorepos", "group:recommended"],
   "labels": ["Maintenance"],
+  "lockFileMaintenance": {
+    "enabled": true,
+    "schedule": ["* * * * 0,1"]
+  },
   "packageRules": [
     {
       "description": "Update Changesets togther.",
