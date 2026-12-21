@@ -1,5 +1,83 @@
 # renovate-changesets
 
+## 1.1.2
+
+### Patch Changes
+
+- [#108](https://github.com/psirenny/renovate-changesets/pull/108)
+  [`60f1599`](https://github.com/psirenny/renovate-changesets/commit/60f15992848fc7c0463410e3fa50fc0663a26151) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [renovate](https://github.com/renovatebot/renovate)
+  from `45.32.2` to `45.32.5`.
+
+- [#113](https://github.com/psirenny/renovate-changesets/pull/113)
+  [`258f426`](https://github.com/psirenny/renovate-changesets/commit/258f42637082584d98503a4db149228f18849c00) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [renovate](https://github.com/renovatebot/renovate)
+  from `45.39.1` to `45.41.1`.
+
+- [#113](https://github.com/psirenny/renovate-changesets/pull/113)
+  [`258f426`](https://github.com/psirenny/renovate-changesets/commit/258f42637082584d98503a4db149228f18849c00) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated `oxlint-tsgolint` from `7.0.2009` to `7.1.2000`.
+
+- [#110](https://github.com/psirenny/renovate-changesets/pull/110)
+  [`a440b66`](https://github.com/psirenny/renovate-changesets/commit/a440b6636ac7f916af031719a4eea94b0e638ed5) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [oxfmt](https://github.com/oxc-project/oxc) from
+  `0.82.0` to `0.83.0`.
+
+- [#112](https://github.com/psirenny/renovate-changesets/pull/112)
+  [`2ae2428`](https://github.com/psirenny/renovate-changesets/commit/2ae2428d27ed4b12c6493936c09a5d13df1d6a48) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [pnpm](https://github.com/pnpm/pnpm) from `12.29.0`
+  to `12.30.0`.
+
+- [#113](https://github.com/psirenny/renovate-changesets/pull/113)
+  [`258f426`](https://github.com/psirenny/renovate-changesets/commit/258f42637082584d98503a4db149228f18849c00) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [typescript](https://github.com/microsoft/TypeScript)
+  from `7.0.2` to `7.1.2`.
+
+- [#113](https://github.com/psirenny/renovate-changesets/pull/113)
+  [`258f426`](https://github.com/psirenny/renovate-changesets/commit/258f42637082584d98503a4db149228f18849c00) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [pnpm](https://github.com/pnpm/pnpm) from `12.30.0`
+  to `12.30.1`.
+
+- [#111](https://github.com/psirenny/renovate-changesets/pull/111)
+  [`062db85`](https://github.com/psirenny/renovate-changesets/commit/062db85214f9f7b10a6e807f9e1c826462fa33ca) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [renovate](https://github.com/renovatebot/renovate)
+  from `45.35.2` to `45.38.0`.
+
+- [#111](https://github.com/psirenny/renovate-changesets/pull/111)
+  [`062db85`](https://github.com/psirenny/renovate-changesets/commit/062db85214f9f7b10a6e807f9e1c826462fa33ca) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated
+  [actions/create-github-app-token](https://github.com/actions/create-github-app-token) from `v3.4.0` to `v3.5.0`.
+
+- [#111](https://github.com/psirenny/renovate-changesets/pull/111)
+  [`062db85`](https://github.com/psirenny/renovate-changesets/commit/062db85214f9f7b10a6e807f9e1c826462fa33ca) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [turbo](https://github.com/vercel/turborepo) from
+  `2.11.14` to `2.11.15`.
+
+- [#113](https://github.com/psirenny/renovate-changesets/pull/113)
+  [`258f426`](https://github.com/psirenny/renovate-changesets/commit/258f42637082584d98503a4db149228f18849c00) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [turbo](https://github.com/vercel/turborepo) from
+  `2.11.16` to `2.11.17`.
+
+- [#110](https://github.com/psirenny/renovate-changesets/pull/110)
+  [`a440b66`](https://github.com/psirenny/renovate-changesets/commit/a440b6636ac7f916af031719a4eea94b0e638ed5) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [oxlint](https://github.com/oxc-project/oxc) from
+  `1.97.0` to `1.98.0`.
+
+- [#112](https://github.com/psirenny/renovate-changesets/pull/112)
+  [`2ae2428`](https://github.com/psirenny/renovate-changesets/commit/2ae2428d27ed4b12c6493936c09a5d13df1d6a48) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [turbo](https://github.com/vercel/turborepo) from
+  `2.11.15` to `2.11.16`.
+
+- [#110](https://github.com/psirenny/renovate-changesets/pull/110)
+  [`a440b66`](https://github.com/psirenny/renovate-changesets/commit/a440b6636ac7f916af031719a4eea94b0e638ed5) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [renovate](https://github.com/renovatebot/renovate)
+  from `45.32.5` to `45.35.2`.
+
+- [#112](https://github.com/psirenny/renovate-changesets/pull/112)
+  [`2ae2428`](https://github.com/psirenny/renovate-changesets/commit/2ae2428d27ed4b12c6493936c09a5d13df1d6a48) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [renovate](https://github.com/renovatebot/renovate)
+  from `45.38.0` to `45.39.1`.
+
 ## 1.1.1
 
 ### Patch Changes
