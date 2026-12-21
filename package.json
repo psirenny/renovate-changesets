@@ -87,11 +87,11 @@
     "npm-package-json-lint-config-default": "10.0.0",
     "oxfmt": "0.83.0",
     "oxlint": "1.98.0",
-    "oxlint-tsgolint": "7.0.2009",
-    "renovate": "45.39.1",
+    "oxlint-tsgolint": "7.1.2000",
+    "renovate": "45.41.1",
     "tsdown": "0.23.10",
-    "turbo": "2.11.16",
-    "typescript": "7.0.2",
+    "turbo": "2.11.17",
+    "typescript": "7.1.2",
     "v8r": "6.1.0",
     "vitest": "5.1.2"
   },
@@ -101,5 +101,5 @@
   "engines": {
     "node": "^24 || >=26"
   },
-  "packageManager": "pnpm@12.30.0"
+  "packageManager": "pnpm@12.30.1"
 }
