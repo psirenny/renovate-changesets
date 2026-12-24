@@ -64,6 +64,14 @@ jobs:
           RENOVATE_REPOSITORIES: ${{ github.repository }}
           RENOVATE_TOKEN: ${{ steps.release-bot-token.outputs.token }}
         run: pnpm exec renovate
+      - name: Update pull requests that are waiting to merge
+        env:
+          GH_REPO: ${{ github.repository }}
+          GH_TOKEN: ${{ steps.release-bot-token.outputs.token }}
+        run: |
+          gh pr list --app psirenny-bot --search head:renovate/ --json autoMergeRequest,mergeable,number \
+            --jq '.[] | select(.autoMergeRequest and .mergeable != "CONFLICTING").number' \
+            | xargs -I {} gh pr update-branch {}
       - name: Assert Renovate reported no warnings or errors
         if: ${{ !cancelled() }}
         env:
