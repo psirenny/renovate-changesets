@@ -1,5 +1,48 @@
 # renovate-changesets
 
+## 1.1.3
+
+### Patch Changes
+
+- [#115](https://github.com/psirenny/renovate-changesets/pull/115)
+  [`17ee9a5`](https://github.com/psirenny/renovate-changesets/commit/17ee9a53e550fa73c4241c63b1719b2e6c43727b) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [renovate](https://github.com/renovatebot/renovate)
+  from `45.41.1` to `45.43.4`.
+
+- [#115](https://github.com/psirenny/renovate-changesets/pull/115)
+  [`17ee9a5`](https://github.com/psirenny/renovate-changesets/commit/17ee9a53e550fa73c4241c63b1719b2e6c43727b) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated
+  [markdownlint-cli2](https://github.com/DavidAnson/markdownlint-cli2) from `0.24.2` to `0.25.0`.
+
+- [#120](https://github.com/psirenny/renovate-changesets/pull/120)
+  [`4b83003`](https://github.com/psirenny/renovate-changesets/commit/4b83003ca9fd3c55b9d64d713adc4ed44eeb5c04) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [renovate](https://github.com/renovatebot/renovate)
+  from `45.44.5` to `45.45.3`.
+
+- [#118](https://github.com/psirenny/renovate-changesets/pull/118)
+  [`c70bda9`](https://github.com/psirenny/renovate-changesets/commit/c70bda92b4c20963fd2699c0c0f7ea34d8ff0248) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [renovate](https://github.com/renovatebot/renovate)
+  from `45.44.2` to `45.44.5`.
+
+- [#130](https://github.com/psirenny/renovate-changesets/pull/130)
+  [`28ee7cf`](https://github.com/psirenny/renovate-changesets/commit/28ee7cf88fa2e9d89d43bb5d51d8c2072e9ebb75) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [turbo](https://github.com/vercel/turborepo) from
+  `2.9.14` to `2.11.17`.
+
+- [#114](https://github.com/psirenny/renovate-changesets/pull/114)
+  [`e2fcbd0`](https://github.com/psirenny/renovate-changesets/commit/e2fcbd0fa810058bd0abaa12d09c2f80a7f8f390) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated the `npm` lockfile.
+
+- [#115](https://github.com/psirenny/renovate-changesets/pull/115)
+  [`17ee9a5`](https://github.com/psirenny/renovate-changesets/commit/17ee9a53e550fa73c4241c63b1719b2e6c43727b) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [tsdown](https://github.com/rolldown/tsdown) from
+  `0.23.10` to `0.23.11`.
+
+- [#117](https://github.com/psirenny/renovate-changesets/pull/117)
+  [`8b13745`](https://github.com/psirenny/renovate-changesets/commit/8b137455e30465e09458e8e5567a01b59db76fbc) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [renovate](https://github.com/renovatebot/renovate)
+  from `45.43.4` to `45.44.2`.
+
 ## 1.1.2
 
 ### Patch Changes
