@@ -1,4 +1,5 @@
 .git/
+.github/aw/actions-lock.json
 .vscode/
 default.json
 pnpm-lock.yaml

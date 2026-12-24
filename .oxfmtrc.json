@@ -1,5 +1,5 @@
 {
-  "ignorePatterns": ["**/dist/**"],
+  "ignorePatterns": ["**/dist/**", ".github/workflows/*.lock.yml"],
   "jsdoc": true,
   "printWidth": 120,
   "proseWrap": "always",
