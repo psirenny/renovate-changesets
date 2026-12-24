@@ -5,6 +5,5 @@ allowBuilds:
   re2: true
 minimumReleaseAge: 4320 # Keep this in sync with Renovate `security:minimumReleaseAgeNpm`.
 minimumReleaseAgeStrict: false
-packages: []
 pmOnFail: download
 strictDepBuilds: false
