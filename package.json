@@ -90,7 +90,7 @@
     "oxlint-tsgolint": "7.1.2000",
     "renovate": "45.45.3",
     "tsdown": "0.23.11",
-    "turbo": "1.13.4",
+    "turbo": "2.9.14",
     "typescript": "7.1.2",
     "v8r": "6.1.0",
     "vitest": "5.1.2"
