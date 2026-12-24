@@ -27,7 +27,7 @@ jobs:
           )"
 
           if [[ -n "${pull_request_number}" ]]; then
-            gh pr merge "${pull_request_number}" --squash
+            gh pr merge "${pull_request_number}" --auto --squash
           else
             echo "No open Release pull request to merge."
           fi
