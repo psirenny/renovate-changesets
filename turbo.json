@@ -1,6 +1,6 @@
 {
-  "$schema": "https://turbo.build/schema.v1.json",
-  "pipeline": {
+  "$schema": "https://turborepo.dev/schema.v2.json",
+  "tasks": {
     "actionlint:check": {
       "inputs": [".github/actionlint.yaml", ".github/workflows/**"]
     },
