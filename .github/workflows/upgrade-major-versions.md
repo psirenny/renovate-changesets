@@ -65,6 +65,7 @@ safe-outputs:
   push-to-pull-request-branch:
     allow-workflows: true
     max: 10
+    patch-format: am
     protected-files: allowed
     required-author: app/psirenny-bot
     target: "*"
