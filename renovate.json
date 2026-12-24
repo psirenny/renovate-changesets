@@ -43,6 +43,11 @@
       "groupName": "non-major dependencies",
       "groupSlug": "non-major",
       "matchUpdateTypes": ["bump", "digest", "minor", "patch", "pin", "pinDigest", "replacement", "rollback"]
+    },
+    {
+      "description": "Ignore generated files.",
+      "enabled": false,
+      "matchFileNames": ["**/*.lock.yml"]
     }
   ],
   "platformAutomerge": true,
