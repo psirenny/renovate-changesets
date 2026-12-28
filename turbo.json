@@ -21,6 +21,14 @@
         "test"
       ]
     },
+    "compile": {
+      "dependsOn": ["gh-aw:compile"]
+    },
+    "gh-aw:compile": {
+      "inputs": [".github/aw/**", ".github/workflows/*.md", "mise.toml"],
+      "outputs": [".github/aw/actions-lock.json", ".github/workflows/*.lock.yml"],
+      "passThroughEnv": ["GH_TOKEN", "GITHUB_TOKEN", "HTTP_PROXY", "HTTPS_PROXY", "https_proxy", "MISE_*"]
+    },
     "markdownlint:check": {
       "inputs": [
         "!.turbo/**",
