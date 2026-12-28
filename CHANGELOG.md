@@ -1,5 +1,53 @@
 # renovate-changesets
 
+## 1.1.4
+
+### Patch Changes
+
+- [#135](https://github.com/psirenny/renovate-changesets/pull/135)
+  [`58d29db`](https://github.com/psirenny/renovate-changesets/commit/58d29db06f978e4eb571dbf8607403cc003a53c4) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [renovate](https://github.com/renovatebot/renovate)
+  from `45.50.0` to `45.51.3`.
+
+- [#131](https://github.com/psirenny/renovate-changesets/pull/131)
+  [`9568e9a`](https://github.com/psirenny/renovate-changesets/commit/9568e9aff89629805e4a16d381836b510aec65cd) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [oxlint](https://github.com/oxc-project/oxc) from
+  `1.98.0` to `1.99.0`.
+
+- [#131](https://github.com/psirenny/renovate-changesets/pull/131)
+  [`9568e9a`](https://github.com/psirenny/renovate-changesets/commit/9568e9aff89629805e4a16d381836b510aec65cd) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [renovate](https://github.com/renovatebot/renovate)
+  from `45.45.3` to `45.47.5`.
+
+- [#131](https://github.com/psirenny/renovate-changesets/pull/131)
+  [`9568e9a`](https://github.com/psirenny/renovate-changesets/commit/9568e9aff89629805e4a16d381836b510aec65cd) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [oxfmt](https://github.com/oxc-project/oxc) from
+  `0.83.0` to `0.84.0`.
+
+- [#134](https://github.com/psirenny/renovate-changesets/pull/134)
+  [`7a04828`](https://github.com/psirenny/renovate-changesets/commit/7a04828d3558441f4699ea17a60052f0d6e5c0b0) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [tsdown](https://github.com/rolldown/tsdown) from
+  `0.23.11` to `0.23.12`.
+
+- [#133](https://github.com/psirenny/renovate-changesets/pull/133)
+  [`57338d2`](https://github.com/psirenny/renovate-changesets/commit/57338d2d748ba4e00380024dd3d23006979c2bcd) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [renovate](https://github.com/renovatebot/renovate)
+  from `45.47.5` to `45.49.4`.
+
+- [#136](https://github.com/psirenny/renovate-changesets/pull/136)
+  [`4974ad3`](https://github.com/psirenny/renovate-changesets/commit/4974ad3f2592b7abd41feb8db9b76ba5fc58e0b9) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated the `npm` lockfile.
+
+- [#135](https://github.com/psirenny/renovate-changesets/pull/135)
+  [`58d29db`](https://github.com/psirenny/renovate-changesets/commit/58d29db06f978e4eb571dbf8607403cc003a53c4) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [pnpm](https://github.com/pnpm/pnpm) from `12.30.1`
+  to `12.31.0`.
+
+- [#134](https://github.com/psirenny/renovate-changesets/pull/134)
+  [`7a04828`](https://github.com/psirenny/renovate-changesets/commit/7a04828d3558441f4699ea17a60052f0d6e5c0b0) Thanks
+  [@psirenny-bot](https://github.com/apps/psirenny-bot)! - Updated [renovate](https://github.com/renovatebot/renovate)
+  from `45.49.4` to `45.50.0`.
+
 ## 1.1.3
 
 ### Patch Changes
