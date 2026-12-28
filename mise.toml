@@ -1,0 +1,4 @@
+#:schema https://mise.jdx.dev/schema/mise.json
+
+[tools]
+"github:github/gh-aw" = { version = "1.4.8", rename_exe = "gh-aw" }

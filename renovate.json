@@ -11,15 +11,17 @@
   ],
   "gitAuthor": "psirenny-bot[bot] <328334403+psirenny-bot[bot]@users.noreply.github.com>",
   "github-actions": {
-    "managerFilePatterns": ["/^README\\.md$/"]
+    "managerFilePatterns": ["/^README\\.md$/", "/^\\.github/workflows/.+\\.md$/"]
   },
   "gitIgnoredAuthors": ["328334403+psirenny-bot[bot]@users.noreply.github.com"],
   "ignorePresets": ["group:monorepos", "group:recommended"],
   "labels": ["Maintenance"],
   "lockFileMaintenance": {
     "enabled": true,
+    "minimumReleaseAge": null,
     "schedule": ["* * * * 0,1"]
   },
+  "minimumReleaseAge": "3 days",
   "packageRules": [
     {
       "description": "Update Changesets togther.",
@@ -59,6 +61,7 @@
       "pnpm install --frozen-lockfile --ignore-scripts",
       "pnpm run build",
       "node dist/cli.js",
+      "pnpm run compile-all",
       "pnpm run oxfmt:fix"
     ],
     "dataFileTemplate": "{{{toJSON upgrades}}}",

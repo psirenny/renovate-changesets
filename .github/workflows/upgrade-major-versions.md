@@ -5,7 +5,8 @@ checkout:
   fetch-depth: 0
 engine:
   id: claude
-  model: claude-opus-5-6
+  version: latest
+  cooldown: 3
   auth:
     type: github-oidc
     provider: anthropic
@@ -84,6 +85,9 @@ steps:
       node-version-file: .node-version
   - name: Install PNPM
     run: npm install --global "$(node --print 'require("./package.json").packageManager')"
+  - uses: jdx/mise-action@c722c743dbd892aaee8cd40b27c07c71f159aa28 # v5.7.0
+    with:
+      minimum_release_age: 3d
 timeout-minutes: 60
 tools:
   bash: [":*"]
@@ -98,7 +102,7 @@ tools:
 1. Check out its branch and read the release notes.
 2. Test it by running what uses the dependency, not only `pnpm run check-all`. For example, install the packed package
    in a new project and check the changesets it writes.
-3. Fix what the update breaks, and call `push_to_pull_request_branch`.
+3. Fix what the update breaks, run `pnpm run compile-all`, and call `push_to_pull_request_branch`.
 4. Call `merge` if it works.
 5. Comment on the pull request with what you ran and what happened.
 
