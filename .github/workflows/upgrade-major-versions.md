@@ -86,7 +86,7 @@ steps:
       node-version-file: .node-version
   - name: Install PNPM
     run: npm install --global "$(node --print 'require("./package.json").packageManager')"
-  - uses: jdx/mise-action@c722c743dbd892aaee8cd40b27c07c71f159aa28 # v5.7.0
+  - uses: jdx/mise-action@a5ec3d509d64a7ab52a24d42140b1d69468bb72d # v5.7.1
     with:
       minimum_release_age: 3d
 timeout-minutes: 60
